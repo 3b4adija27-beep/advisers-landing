@@ -1333,6 +1333,10 @@
   <link rel="stylesheet" href="assets/brand/editorial-experience.css">
   <link rel="stylesheet" href="assets/brand/premium-refinement.css?v=bc8a9984a13d">
   <link rel="stylesheet" href="assets/brand/recursos-corporativos.css">
+  <style>
+    #advperAssistantTrigger .advper-ai-glyph::before { background: conic-gradient(from 20deg,#109888,#134775,#7bdbc5,#109888); }
+    #advperAssistantTrigger .advper-ai-glyph > img { position: absolute; inset: -2px; display: block; width: calc(100% + 4px); height: calc(100% + 4px); max-width: none; }
+  </style>
   <link rel="alternate" hreflang="en" href="en.html">
 </head>
 <body>
@@ -2231,7 +2235,7 @@
   <section aria-label="Asistente central ADVPER IA" class="advper-assistant-panel is-shared" id="advperAssistantPanel" hidden>
     <iframe allow="microphone" referrerpolicy="strict-origin-when-cross-origin" data-src="https://advper.advper.cloud/embed/assistant?platform=LANDING" title="ADVPER IA"></iframe>
   </section>
-  <button aria-expanded="false" aria-controls="advperAssistantPanel" class="advper-assistant-trigger" id="advperAssistantTrigger" type="button"><span class="advper-ai-glyph" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5v8M16 19v8M5 16h8M19 16h8"/><path d="m9 9 4 4M19 19l4 4M23 9l-4 4M13 19l-4 4"/><circle cx="16" cy="16" r="3"/></svg></span><span>ADVPER IA</span></button>
+  <button aria-expanded="false" aria-controls="advperAssistantPanel" class="advper-assistant-trigger" id="advperAssistantTrigger" type="button"><span class="advper-ai-glyph" aria-hidden="true"><img src="assets/brand/advper-ia-a-clara-v1.svg" alt=""></span><span>ADVPER IA</span></button>
 </div>
 <script>
   (() => {
